@@ -20,7 +20,7 @@ _Week 2 (2/8-2/14)_: Find sprites, move a sprite around a virtual space with col
 
 _Week 3 (2/15-2/21)_: Add monsters and pathfinding. Add inanimate objects like chests, gold, and potions. Add the combat system and do more play testing. Begin work on integrating our existing maze generation code from Assignment 3 into the game.
 
-_Week 4 (2/22-2/28)_: Finalize level design, monsters, inanimate objects, and being discussion about the presentation. More play testing.
+_Week 4 (2/22-2/28)_: Finalize level design, monsters, inanimate objects, and begin discussion about the presentation. More play testing.
 
 _Week 5/6 (3/1-3/11)_: More play testing, finalize and present the presentation. Do any final tweaking before the due date.
 
