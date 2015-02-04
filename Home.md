@@ -26,7 +26,7 @@ _Week 5/6 (3/1-3/11)_: More play testing, finalize and present the presentation.
 
 **Implementation approach**:
 
-C++, Oxygine 2D (http://oxygine.org/)
+C++ and Oxygine, the 2D C++ game framework (http://oxygine.org/)
 
 **Risk-management**:
 
