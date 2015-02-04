@@ -1,4 +1,4 @@
-**Team Name**: Plastic Ocean
+**Team Name**: plastic-ocean
 
 **Leader Name**: Keith Hamm
 
