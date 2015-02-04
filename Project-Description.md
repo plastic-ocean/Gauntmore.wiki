@@ -4,7 +4,7 @@
 
 **Team Members**: Steven Warren, Benjamin Barnes, David Wenzel
 
-**Game Name**: Castle Gauntmore
+**Game Name**: Gauntmore
 
 **Project Description**:
 
