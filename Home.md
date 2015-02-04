@@ -8,21 +8,21 @@
 
 **Project Description**:
 
-2D, top down, hack-and-slash, rogue-like, procedural map generation, real time, “gauntlet-style” video game. Expand.
+Gauntmore will be a 2D, top down, hack-and-slash, real-time, roguelike, with procedural map generation, and permanent death. Gauntmore will sit firmly in the genre defined by classic games like Gauntlet. The player will move through a castle with randomly generated maze-like rooms full of monsters. Player characters and monsters will have basic stats like attack, defense, and hit points that are used in a real-time, hack-and-slash, button mashing combat system. Throughout the dungeon will be chests with healing potions or gold. Monsters will use a pathfinding system so they seek out and attempt to attack the player at every turn. When a monster is killed it will drop either a potion or more gold. Gold retrieved during play will be displayed on the screen. The ever increasing gold count, dropping health, waves of monsters, and the threat of permanent death should create an intense, but enjoyable game.
 
-We will coordinate using online communication methods such as Hangouts, email, texting. Github for code hosting. We will meet in person regularly to combine code and test.
+We will coordinate using online communication methods such as Hipchat, email, and with SMS. We will meet in person regularly to combine code and test. We will use Github for code hosting and to host our design documents.
 
 **Timeline**:
 
-_Week 1 (2/3-2/9)_: Learn the libraries, create the high level overview plan, decide classes and design the interfaces, divide the task
+_Week 1 (2/3-2/9)_: Learn the libraries, create the high level overview plan, decide classes, design the interfaces, and divide the tasks.
 
-_Week 2 (2/8-2/14)_: move a sprite around a virtual space with collision detection, this will be the real-time vs turn-based decision, playtesting
+_Week 2 (2/8-2/14)_: Find sprites, move a sprite around a virtual space with collision detection, and basic room design. This will be the week we decide on a real-time vs turn-based game. Play testing will be conducted after every major update. If it looks like we can complete these tasks and still have more time we will pull tasks forward from Week 3.
 
-_Week 3 (2/15-2/21)_: add monster(s) and add the combat system, playtesting
+_Week 3 (2/15-2/21)_: Add monsters and pathfinding. Add inanimate object like chests, gold, and potions. Add the combat system and do more play testing. Begin work on integrating our existing maze generation code from Assignment 3 into the game.
 
-_Week 4 (2/22-2/28)_: full level design and adding other items to the maps, being presentation discussion and preparation, playtesting
+_Week 4 (2/22-2/28)_: Finalize level design, monsters, inanimate objects, and being discussion about the presentation. More play testing.
 
-_Week 5/6 (3/1-3/11)_: playtesting, presentation, final tweeking
+_Week 5/6 (3/1-3/11)_: More play testing, finalize and present the presentation. Do any final tweaking before the due date.
 
 **Implementation approach**:
 
@@ -30,4 +30,4 @@ C++, Oxygine 2D (http://oxygine.org/)
 
 **Risk-management**:
 
-Real-time may end up being too complicated to handle, then we’ll rework to be turn-based.
+Real-time may end up being too complicated to handle. The second week, after we better understand the game engine, we make the final decision. If real-time doesn't seem possible we’ll rework the code to be turn-based.
