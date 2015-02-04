@@ -14,7 +14,7 @@ We will coordinate using online communication methods such as Hipchat, email, an
 
 **Timeline**:
 
-_Week 1 (2/3-2/9)_: Learn the libraries, create the high level overview plan, decide classes, design the interfaces, and divide the tasks.
+_Week 1 (2/3-2/7)_: Learn the libraries, create the high level overview plan, decide classes, design the interfaces, and divide the tasks.
 
 _Week 2 (2/8-2/14)_: Find sprites, move a sprite around a virtual space with collision detection, and basic room design. This will be the week we decide on a real-time vs turn-based game. Play testing will be conducted after every major update. If it looks like we can complete these tasks and still have more time we will pull tasks forward from Week 3.
 
