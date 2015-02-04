@@ -18,7 +18,7 @@ _Week 1 (2/3-2/9)_: Learn the libraries, create the high level overview plan, de
 
 _Week 2 (2/8-2/14)_: Find sprites, move a sprite around a virtual space with collision detection, and basic room design. This will be the week we decide on a real-time vs turn-based game. Play testing will be conducted after every major update. If it looks like we can complete these tasks and still have more time we will pull tasks forward from Week 3.
 
-_Week 3 (2/15-2/21)_: Add monsters and pathfinding. Add inanimate object like chests, gold, and potions. Add the combat system and do more play testing. Begin work on integrating our existing maze generation code from Assignment 3 into the game.
+_Week 3 (2/15-2/21)_: Add monsters and pathfinding. Add inanimate objects like chests, gold, and potions. Add the combat system and do more play testing. Begin work on integrating our existing maze generation code from Assignment 3 into the game.
 
 _Week 4 (2/22-2/28)_: Finalize level design, monsters, inanimate objects, and being discussion about the presentation. More play testing.
 
