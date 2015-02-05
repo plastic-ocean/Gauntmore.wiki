@@ -3,7 +3,7 @@
 - sprites
 - collision detection
 - keyboard input
-- add additional unit (attack, defense, health, etc)
+- add additional unit attributes (attack, defense, health, etc)
 - monsters (start with base class, then extend)
 - inanimates
     - chest
