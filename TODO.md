@@ -1,0 +1,14 @@
+- tileset
+- map generation
+- sprites
+- collision detection
+- keyboard input
+- add additional unit (attack, defense, health, etc)
+- monsters (start with base class, then extend)
+- inanimates
+    - chest
+    - potion
+    - gold
+- monster pathfinding
+- object interaction logic
+- combat system
