@@ -1,5 +1,5 @@
-- tileset
-- map generation
+- tileset (keith)
+- map generation (keith)
 - sprites
 - collision detection
 - keyboard input
