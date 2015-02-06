@@ -1,6 +1,6 @@
 - tileset (keith)
 - map generation (keith)
-- sprites
+- sprites/player (David)
 - collision detection
 - keyboard input
 - add additional unit attributes (attack, defense, health, etc)
