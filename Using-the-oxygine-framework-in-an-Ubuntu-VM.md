@@ -1,4 +1,4 @@
-To use the oxygine-framework in either an Ubuntu VM on on ix there are several things that need to be installed:
+To use the oxygine-framework in either an Ubuntu VM or on ix there are several things that need to be installed:
 
 * SDL2 (libsdl2-2.0 libsdl2-dev)
 * curl library (libcurl4-gnutls-dev)
@@ -17,3 +17,5 @@ Here are the commands I used to setup a fresh VM-based Ubuntu 14.04 Desktop inst
 `sudo apt-get install git vim curl libsdl2-2.0 libsdl2-dev libcurl4-gnutls-dev libjpeg8-dev zlib1g-dev libpng12-dev freeglut3`
 
 After installing all these dependencies, download the [oxygine-framework](http://oxygine.org/download.php). You can put it anywhere you want. Navigate to one of the demo projects, then to the proj.cmake directory. You have to modify the permissions on the run.sh file with `chmod 755 run.sh` to make it executable. Then `./run.sh` should get the project up and running.
+
+To run the project on ix you first need to connect in a way that forwards any video dependent operations to your local machine. Fortunately, apple includes XQuartz in Mac OS X by default. You only need to access ix using `ssh -X`. Then when you `./run.sh` the window should open on your local machine.
