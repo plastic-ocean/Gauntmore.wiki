@@ -3,9 +3,9 @@
 - sprites/player (David)
 - collision detection
 - keyboard input
-- add additional unit attributes (attack, defense, health, etc)
-- monsters (start with base class, then extend)
-- inanimates
+- add additional unit attributes (attack, defense, health, etc) (David)
+- monsters (start with base class, then extend) (David)
+- inanimates (David)
     - chest
     - potion
     - gold
