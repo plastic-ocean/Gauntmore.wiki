@@ -14,7 +14,7 @@ Here are the commands I used to setup a fresh VM-based Ubuntu 14.04 Desktop inst
 
 `sudo apt-get upgrade`
 
-`sudo apt-get install git vim curl libsdl2-2.0 libsdl2-dev libcurl4-gnutls-dev libjpeg8-dev zlib1g-dev libpng12-dev freeglut3`
+`sudo apt-get install git vim curl cmake libsdl2-2.0 libsdl2-dev libcurl4-gnutls-dev libjpeg8-dev zlib1g-dev libpng12-dev freeglut3`
 
 After installing all these dependencies, download the [oxygine-framework](http://oxygine.org/download.php). You can put it anywhere you want. Navigate to one of the demo projects, then to the proj.cmake directory. You have to modify the permissions on the run.sh file with `chmod 755 run.sh` to make it executable. Then `./run.sh` should get the project up and running.
 
