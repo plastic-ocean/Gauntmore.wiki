@@ -2,7 +2,7 @@
 - map generation (keith)
 - sprites/player (David)
 - collision detection
-- keyboard input
+- keyboard input (Ben)
 - add additional unit attributes (attack, defense, health, etc) (David)
 - monsters (start with base class, then extend) (David)
 - inanimates (David)
