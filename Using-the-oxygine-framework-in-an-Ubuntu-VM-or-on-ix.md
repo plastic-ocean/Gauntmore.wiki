@@ -6,7 +6,7 @@ To use the oxygine-framework in either an Ubuntu VM or on ix there are several t
 * OpenGL (freeglut3)
 * other useful tools (git curl)
 
-If you want to work in a VM you need to download [Ubuntu Desktop](http://www.ubuntu.com/download) and [Virtualbox](https://www.virtualbox.org/wiki/Downloads). After the downloads complete, install Virtualbox, launch it, create a new VM, start it, and select the Ubuntu ISO you downloaded. Ubuntu will offer to let you run from the ISO, but I chose to install so wouldn't have to set it up again every time.
+If you want to work in a VM you need to download [Ubuntu Desktop](http://www.ubuntu.com/download) and [Virtualbox](https://www.virtualbox.org/wiki/Downloads). After the downloads complete, install Virtualbox, launch it, create a new VM, start it, and select the Ubuntu ISO you downloaded. Ubuntu will offer to let you run from the ISO, but I chose to install so I wouldn't have to set it up again every time.
 
 Here are the commands I used to setup a fresh VM-based Ubuntu 14.04 Desktop install:
 
