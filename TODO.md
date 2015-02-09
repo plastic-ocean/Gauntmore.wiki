@@ -1,4 +1,5 @@
 - find a better tileset
+- procedural map generation (Keith)
 - ~~manual map generation~~ (Keith)
 - sprites/player (David)
 - ~~collision detection~~ (Keith)
