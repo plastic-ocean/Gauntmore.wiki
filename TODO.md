@@ -1,8 +1,8 @@
-- tileset (keith)
-- map generation (keith)
+- find a better tileset
+- ~~manual map generation~~ (Keith)
 - sprites/player (David)
-- collision detection
-- keyboard input (Ben)
+- ~~collision detection~~ (Keith)
+- ~~keyboard input~~ (Keith)
 - add additional unit attributes (attack, defense, health, etc) (David)
 - monsters (start with base class, then extend) (David)
 - inanimates (David)
